@@ -1,0 +1,92 @@
+i , h2{
+    color: var(--main-color);
+}
+
+.line{
+    background-color:var(--main-color);
+    width: 100px;
+    height: 4px;
+}
+
+
+figcaption {
+
+    opacity: 0;
+    transition: all .6s;
+}
+label {
+    color: green;
+    padding-top: 10px;
+}
+
+.form-control:focus{
+    border-bottom: #dee !important;
+}
+.form-group {
+  position: relative;
+}
+
+.form-group label {
+  position: absolute;
+  left: 5px;
+  top: 50%;
+  transform: translateY(-50%);
+  transition: all 0.3s ease;
+  color: #aaa;
+  pointer-events: none;
+  opacity: 0; 
+}
+
+.form-group input:focus + label,
+.form-group label.top-40 {
+  top: -10px;      
+
+  font-size: 12px; 
+  color:rgb(24, 124, 24); 
+  opacity: 1;      
+}
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group input {
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+.form-group label {
+  position: absolute;
+  left: 12px;              
+  top: 50%;
+  transform: translateY(-50%);
+  transition: all 0.3s ease;
+  color: #aaa;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.form-group input:focus + label,
+.form-group label.top-40 {
+  top: -12px;
+  font-size: 12px;
+  color:#1ABC9C;
+  opacity: 1;
+}
+
+button {
+    background-color:#1ABC9C;
+    padding: 10px 15px;
+    color: #fff;
+    border-radius:   7px;
+    border: 1px solid #1ABC9C;
+}
+
+section {
+  min-height: 100vh;             
+    display: flex;
+  flex-direction: column;
+  justify-content: flex-end;     
+    align-items: center;           
+  
+  scroll-margin-top: 120px;      
+}

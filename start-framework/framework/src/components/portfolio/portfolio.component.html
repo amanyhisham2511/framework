@@ -1,0 +1,35 @@
+
+
+<section class="container py-5">
+  <div class="row g-4">
+    @for (img of images; track $index) {
+      <div class="col-lg-4 col-md-6">
+        <figure class="position-relative overflow-hidden" (click)="openModal(img)">
+          <img [src]="img" class="w-100 rounded-3" alt="">
+          <figcaption
+            class="bg-second rounded-3 position-absolute top-0 start-0 d-flex align-items-center justify-content-center w-100 h-100">
+            <i class="fa-solid fa-plus fa-3x text-white"></i>
+          </figcaption>
+        </figure>
+      </div>
+    }
+  </div>
+</section>
+
+<div class="modal fade" id="imageModal" tabindex="-1" (click)="closeModal($event)">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content bg-transparent border-0">
+      <div class="modal-body text-center">
+        @if (selectedImage) {
+          <img [src]="selectedImage" class="img-fluid rounded-3" alt="">
+        }
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
